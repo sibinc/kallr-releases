@@ -1,0 +1,1 @@
+LwKallr APK releases (arm64). Consumed by the in-app updater (releases/latest).
